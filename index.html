@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+		<script defer src="./main.js"></script>
+		<title>Profile Card</title>
+	</head>
+	<body>
+		<main>
+			<article data-testid="test-profile-card" id="profile-card">
+				<section class="profile-avatar">
+					<figure>
+						<img src="./img/Cheta's Profile Picture...jpg" alt="A Portrait of Cheta Dev - Frontend Developer" data-testid="test-user-avatar" width="120" height="120" />
+					</figure>
+				</section>
+				<section class="profile-content">
+					<h2 data-testid="test-user-name" aria-label="user name">Cheta Dev</h2>
+					<h3 aria-label="user role">Frontend Developer</h3>
+					<p data-testid="test-user-bio" id="user-bio">I am a passionate frontend developer with a strong interest in building responsive, accessible, and user-friendly web applications. I enjoy working with modern web technologies like HTML, CSS, JavaScript, and frameworks such as React and Redux. I am constantly learning and improving my skills by building real-world projects and exploring new tools that enhance user experience and performance.</p>
+
+					<nav data-testid="test-user-social-links">
+						<ul id="social-links">
+							<li>
+								<a href="https://www.instagram.com/nwaforchetachukwu/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-instagram"> <i class="fa-brands fa-instagram"></i> </a>
+							</li>
+							<li>
+								<a href="https://x.com/Augustphoenix15" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter"> <i class="fa-brands fa-x-twitter"></i> </a>
+							</li>
+							<li>
+								<a href="https://www.linkedin.com/in/nwafor-emmanuel-458a2b249/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin"> <i class="fa-brands fa-linkedin-in"></i> </a>
+							</li>
+							<li>
+								<a href="https://github.com/Scarlet70" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github"> <i class="fa-brands fa-github"></i> </a>
+							</li>
+						</ul>
+					</nav>
+					<article class="lists">
+						<section>
+							<details>
+								<ul data-testid="test-user-hobbies">
+									<li>Coding</li>
+									<li>Reading</li>
+									<li>Cooking</li>
+								</ul>
+								<summary>Hobbies</summary>
+							</details>
+						</section>
+						<section>
+							<details>
+								<ul data-testid="test-user-dislikes">
+									<li>Slow internet</li>
+									<li>Bad UI</li>
+									<li>No Data</li>
+								</ul>
+								<summary>Dislikes</summary>
+							</details>
+						</section>
+					</article>
+					<time datetime="" data-testid="test-user-time" aria-live="polite">12:45:30</time>
+				</section>
+			</article>
+		</main>
+		<footer>
+			<small>copyright&copy;2026cheta.dev</small>
+		</footer>
+	</body>
+</html>

@@ -1,0 +1,159 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+	background: url(./img/bodybg2.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+a {
+	text-decoration: none;
+}
+
+ul {
+	list-style-type: none;
+}
+
+header {
+	color: whitesmoke;
+	padding: 0.5rem;
+}
+
+h1 {
+	font-size: 1.4rem;
+}
+
+h2 {
+	text-align: center;
+	font-size: 1.3rem;
+}
+
+h3 {
+	text-align: center;
+	font-size: 0.8rem;
+	margin-bottom: 0.7rem;
+}
+
+main {
+	padding: 2rem;
+	flex: 1;
+}
+
+#profile-card {
+	background: rgba(255, 192, 203, 0.5);
+	padding: 2.5rem;
+	width: 80%;
+	max-width: 700px;
+	border-radius: 1rem;
+	margin: 30px auto;
+	display: flex;
+	flex-direction: column;
+	backdrop-filter: blur(6px);
+	box-shadow: 0px 0px 50px 1px #666666;
+}
+
+figure {
+	height: 120px;
+	display: grid;
+	place-content: center;
+	margin-bottom: 0.5rem;
+}
+
+figure img {
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	box-shadow: 0px 0px 10px 0px rgb(252, 11, 51);
+}
+
+#user-bio {
+	font-size: 0.8rem;
+	text-align: justify;
+	margin-bottom: 0.8rem;
+}
+
+time {
+	display: block;
+	margin-bottom: 1rem;
+	font-size: 0.8rem;
+	font-style: italic;
+	text-align: right;
+	color: #333;
+}
+
+#social-links {
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: center;
+	height: auto;
+	gap: 1rem;
+	margin-bottom: 1rem;
+}
+
+#social-links i {
+	font-size: 1.2rem;
+	color: #333;
+}
+
+.lists {
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: center;
+	gap: 3rem;
+	margin-bottom: 1rem;
+}
+
+.lists section {
+	width: calc(50% - 1rem);
+}
+
+.lists h3 {
+	font-size: 0.9rem;
+}
+
+.lists li {
+	font-size: 0.7rem;
+}
+
+summary {
+	color: rgb(104, 32, 62);
+	font-size: 0.9rem;
+}
+
+footer {
+	color: rgb(92, 90, 90);
+	text-align: center;
+	padding: 0.3rem;
+}
+
+@media screen and (min-width: 700px) {
+	#profile-card {
+		flex-direction: row;
+		gap: 2rem;
+	}
+
+	h2,
+	h3 {
+		text-align: left;
+	}
+
+	#social-links {
+		justify-content: flex-start;
+	}
+
+	.lists {
+		justify-content: flex-start;
+	}
+
+	#user-bio {
+		font-size: 0.9rem;
+	}
+}

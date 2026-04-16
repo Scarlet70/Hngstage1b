@@ -41,9 +41,7 @@ JavaScript (Vanilla)
 
 ## Live Demo
 
-_Add your deployed project link here_
-
----
+## (https://hngstage1b-nu.vercel.app/)
 
 ## GitHub Repository
 
@@ -63,3 +61,5 @@ _Add your deployed project link here_
 
 Cheta Dev
 Frontend Developer
+
+---
